@@ -1,0 +1,19 @@
+﻿# NetBeans
+nbproject/
+nbbuild/
+dist/
+
+# VS Code
+.vscode/
+
+# Composer
+/vendor/
+
+# Environment
+.env
+*.env
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
